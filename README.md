@@ -5,8 +5,8 @@
 **Turn your AI coding agent into a one-person game studio.**
 
 Describe a game idea. Your agent asks a few questions, writes a one-page brief,
-installs 80+ game-dev skills, builds a playable game, plays it, tunes it, and
-hands you something you can actually run.
+installs 82 game-dev skills plus a router, builds a playable game, plays it,
+tunes it, and hands you something you can actually run.
 
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-informational)](https://agentskills.io)
 [![Skills](https://img.shields.io/badge/skills-2-brightgreen)](skills/)
@@ -27,7 +27,7 @@ Two skills, two moments:
 
 Bootstraps the whole AI game-dev environment:
 
-- Installs [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — 83 skills covering Godot, Unity, Unreal, Phaser, three.js, Roblox, Bevy and more, plus a router that picks the right skill per task.
+- Installs [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — 82 skills covering Godot, Unity, Unreal, Phaser, three.js, Roblox, Bevy and more, plus a router that picks the right skill per task.
 - Optionally wires [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) workflow files (briefs, stories, reviews) when the agent is Claude Code.
 - Points you to [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) when a managed desktop app with AI assets and hosted multiplayer fits better than a repo you maintain.
 - Writes a minimal project instruction file (`AGENTS.md` / `CLAUDE.md`) so every future session knows the engine, how to run the game, and the constraints.
@@ -59,7 +59,8 @@ Or copy the folders manually:
 
 No runtime dependencies, no scripts, no API keys. The skills are structured
 prompt files — paste a `SKILL.md` into `AGENTS.md` or `CLAUDE.md` and it works
-too.
+too. The one-line install command above needs Node.js (`npx`) and network
+access; the setup skill also downloads the upstream skills library.
 
 Then just say:
 

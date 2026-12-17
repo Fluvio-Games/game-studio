@@ -1,0 +1,24 @@
+Fluvio Games — game-studio
+Copyright (c) 2026 Fluvio Games
+
+This repository is licensed under the MIT License (see LICENSE).
+
+The skills in this repository distill workflows and conventions from the
+following open-source projects. Their attribution and license notices are
+retained here:
+
+- awesome-gamedev-agent-skills
+  https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+  License: Apache License 2.0
+
+- Claude-Code-Game-Studios
+  https://github.com/Donchitos/Claude-Code-Game-Studios
+  License: MIT
+
+- ohmygame
+  https://github.com/WhiteTowerAI/ohmygame
+  License: Apache License 2.0
+
+No source code from these projects is bundled in this repository; the skills
+are original prompt files that reference and, at setup time, install the
+upstream projects under their own terms.

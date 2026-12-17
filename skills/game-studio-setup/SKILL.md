@@ -2,7 +2,7 @@
 name: game-studio-setup
 description: >
   Bootstraps a game-development AI setup for a project: installs the
-  awesome-gamedev-agent-skills library (82+ engine/discipline/genre skills plus
+  awesome-gamedev-agent-skills library (82 engine/discipline/genre skills plus
   the router), optionally wires in Claude-Code-Game-Studios workflow files, and
   records when OhMyGame is the better tool. Use when starting a new game
   project, when the user asks to "set up AI game dev", "install game dev
@@ -65,8 +65,10 @@ For any game-development task, load the `router` skill first and follow the skil
   # then copy /tmp/agds/skills and /tmp/agds/router into the agent's skills dir
   ```
 
-- Verify: list the skills directory and confirm `router/SKILL.md` and at least
-  the `workflows/` folder are present.
+- Verify: list the installed skills directory and confirm `router/SKILL.md` and
+  at least one workflow skill such as `game-loop/SKILL.md` are present. The
+  installer flattens every skill into `<skills-dir>/<skill-name>/SKILL.md` —
+  there is no `workflows/` folder after install.
 
 ## Step 2 — Optional: studio workflow (Claude Code only)
 
@@ -85,7 +87,8 @@ If both conditions hold:
    ```
 
 2. For a NEW empty project, the lightest integration is to copy the workflow
-   essentials into the project: `.claude/` (agents, commands, hooks) and
+   essentials into the project: `.claude/` (agents, skills, hooks, engines,
+   genres, rules, settings.json, statusline.sh) and
    `project.yaml` + `CLAUDE.md` from the template root. Set
    `modes.rigor: minimal` in `project.yaml` — the heavy GDD/story process is
    opt-in via `/project-settings` later.
